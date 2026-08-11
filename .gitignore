@@ -1,0 +1,27 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.elf
+*.hex
+*.bin
+*.map
+*.out
+build/
+cmake-build-*/
+Debug/
+Release/
+
+# IDE 及系统文件
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# 测试缓存
+*.gcda
+*.gcno
